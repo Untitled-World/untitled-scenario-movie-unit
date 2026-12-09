@@ -1,0 +1,239 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4439614360720044520
+  },
+  "m_Name": "MovieBundleBuildData",
+  "totalbyte": 14679808,
+  "movieBundleDatas": [
+    {
+      "index": 0,
+      "usmFileName": "Leoneed_ed1_logoanimation_se_fix-001.usm.bytes"
+    },
+    {
+      "index": 1,
+      "usmFileName": "Leoneed_ed1_logoanimation_se_fix-002.usm.bytes"
+    },
+    {
+      "index": 2,
+      "usmFileName": "Leoneed_ed1_logoanimation_se_fix-003.usm.bytes"
+    },
+    {
+      "index": 3,
+      "usmFileName": "Leoneed_ed1_logoanimation_se_fix-004.usm.bytes"
+    },
+    {
+      "index": 4,
+      "usmFileName": "Leoneed_ed1_logoanimation_se_fix-005.usm.bytes"
+    },
+    {
+      "index": 5,
+      "usmFileName": "Leoneed_ed1_logoanimation_se_fix-006.usm.bytes"
+    },
+    {
+      "index": 6,
+      "usmFileName": "Leoneed_ed1_logoanimation_se_fix-007.usm.bytes"
+    },
+    {
+      "index": 7,
+      "usmFileName": "Leoneed_ed1_logoanimation_se_fix-008.usm.bytes"
+    },
+    {
+      "index": 8,
+      "usmFileName": "Leoneed_ed1_logoanimation_se_fix-009.usm.bytes"
+    },
+    {
+      "index": 9,
+      "usmFileName": "Leoneed_ed1_logoanimation_se_fix-010.usm.bytes"
+    },
+    {
+      "index": 10,
+      "usmFileName": "Leoneed_ed1_logoanimation_se_fix-011.usm.bytes"
+    },
+    {
+      "index": 11,
+      "usmFileName": "Leoneed_ed1_logoanimation_se_fix-012.usm.bytes"
+    },
+    {
+      "index": 12,
+      "usmFileName": "Leoneed_ed1_logoanimation_se_fix-013.usm.bytes"
+    },
+    {
+      "index": 13,
+      "usmFileName": "Leoneed_ed1_logoanimation_se_fix-014.usm.bytes"
+    },
+    {
+      "index": 14,
+      "usmFileName": "Leoneed_ed1_logoanimation_se_fix-015.usm.bytes"
+    },
+    {
+      "index": 15,
+      "usmFileName": "Leoneed_ed1_logoanimation_se_fix-016.usm.bytes"
+    },
+    {
+      "index": 16,
+      "usmFileName": "Leoneed_ed1_logoanimation_se_fix-017.usm.bytes"
+    },
+    {
+      "index": 17,
+      "usmFileName": "Leoneed_ed1_logoanimation_se_fix-018.usm.bytes"
+    },
+    {
+      "index": 18,
+      "usmFileName": "Leoneed_ed1_logoanimation_se_fix-019.usm.bytes"
+    },
+    {
+      "index": 19,
+      "usmFileName": "Leoneed_ed1_logoanimation_se_fix-020.usm.bytes"
+    },
+    {
+      "index": 20,
+      "usmFileName": "Leoneed_ed1_logoanimation_se_fix-021.usm.bytes"
+    },
+    {
+      "index": 21,
+      "usmFileName": "Leoneed_ed1_logoanimation_se_fix-022.usm.bytes"
+    },
+    {
+      "index": 22,
+      "usmFileName": "Leoneed_ed1_logoanimation_se_fix-023.usm.bytes"
+    },
+    {
+      "index": 23,
+      "usmFileName": "Leoneed_ed1_logoanimation_se_fix-024.usm.bytes"
+    },
+    {
+      "index": 24,
+      "usmFileName": "Leoneed_ed1_logoanimation_se_fix-025.usm.bytes"
+    },
+    {
+      "index": 25,
+      "usmFileName": "Leoneed_ed1_logoanimation_se_fix-026.usm.bytes"
+    },
+    {
+      "index": 26,
+      "usmFileName": "Leoneed_ed1_logoanimation_se_fix-027.usm.bytes"
+    },
+    {
+      "index": 27,
+      "usmFileName": "Leoneed_ed1_logoanimation_se_fix-028.usm.bytes"
+    },
+    {
+      "index": 28,
+      "usmFileName": "Leoneed_ed1_logoanimation_se_fix-029.usm.bytes"
+    },
+    {
+      "index": 29,
+      "usmFileName": "Leoneed_ed1_logoanimation_se_fix-030.usm.bytes"
+    },
+    {
+      "index": 30,
+      "usmFileName": "Leoneed_ed1_logoanimation_se_fix-031.usm.bytes"
+    },
+    {
+      "index": 31,
+      "usmFileName": "Leoneed_ed1_logoanimation_se_fix-032.usm.bytes"
+    },
+    {
+      "index": 32,
+      "usmFileName": "Leoneed_ed1_logoanimation_se_fix-033.usm.bytes"
+    },
+    {
+      "index": 33,
+      "usmFileName": "Leoneed_ed1_logoanimation_se_fix-034.usm.bytes"
+    },
+    {
+      "index": 34,
+      "usmFileName": "Leoneed_ed1_logoanimation_se_fix-035.usm.bytes"
+    },
+    {
+      "index": 35,
+      "usmFileName": "Leoneed_ed1_logoanimation_se_fix-036.usm.bytes"
+    },
+    {
+      "index": 36,
+      "usmFileName": "Leoneed_ed1_logoanimation_se_fix-037.usm.bytes"
+    },
+    {
+      "index": 37,
+      "usmFileName": "Leoneed_ed1_logoanimation_se_fix-038.usm.bytes"
+    },
+    {
+      "index": 38,
+      "usmFileName": "Leoneed_ed1_logoanimation_se_fix-039.usm.bytes"
+    },
+    {
+      "index": 39,
+      "usmFileName": "Leoneed_ed1_logoanimation_se_fix-040.usm.bytes"
+    },
+    {
+      "index": 40,
+      "usmFileName": "Leoneed_ed1_logoanimation_se_fix-041.usm.bytes"
+    },
+    {
+      "index": 41,
+      "usmFileName": "Leoneed_ed1_logoanimation_se_fix-042.usm.bytes"
+    },
+    {
+      "index": 42,
+      "usmFileName": "Leoneed_ed1_logoanimation_se_fix-043.usm.bytes"
+    },
+    {
+      "index": 43,
+      "usmFileName": "Leoneed_ed1_logoanimation_se_fix-044.usm.bytes"
+    },
+    {
+      "index": 44,
+      "usmFileName": "Leoneed_ed1_logoanimation_se_fix-045.usm.bytes"
+    },
+    {
+      "index": 45,
+      "usmFileName": "Leoneed_ed1_logoanimation_se_fix-046.usm.bytes"
+    },
+    {
+      "index": 46,
+      "usmFileName": "Leoneed_ed1_logoanimation_se_fix-047.usm.bytes"
+    },
+    {
+      "index": 47,
+      "usmFileName": "Leoneed_ed1_logoanimation_se_fix-048.usm.bytes"
+    },
+    {
+      "index": 48,
+      "usmFileName": "Leoneed_ed1_logoanimation_se_fix-049.usm.bytes"
+    },
+    {
+      "index": 49,
+      "usmFileName": "Leoneed_ed1_logoanimation_se_fix-050.usm.bytes"
+    },
+    {
+      "index": 50,
+      "usmFileName": "Leoneed_ed1_logoanimation_se_fix-051.usm.bytes"
+    },
+    {
+      "index": 51,
+      "usmFileName": "Leoneed_ed1_logoanimation_se_fix-052.usm.bytes"
+    },
+    {
+      "index": 52,
+      "usmFileName": "Leoneed_ed1_logoanimation_se_fix-053.usm.bytes"
+    },
+    {
+      "index": 53,
+      "usmFileName": "Leoneed_ed1_logoanimation_se_fix-054.usm.bytes"
+    },
+    {
+      "index": 54,
+      "usmFileName": "Leoneed_ed1_logoanimation_se_fix-055.usm.bytes"
+    },
+    {
+      "index": 55,
+      "usmFileName": "Leoneed_ed1_logoanimation_se_fix-056.usm.bytes"
+    }
+  ]
+}

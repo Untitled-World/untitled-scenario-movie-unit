@@ -1,0 +1,287 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4439614360720044520
+  },
+  "m_Name": "MovieBundleBuildData",
+  "totalbyte": 17787424,
+  "movieBundleDatas": [
+    {
+      "index": 0,
+      "usmFileName": "light_sound-001.usm.bytes"
+    },
+    {
+      "index": 1,
+      "usmFileName": "light_sound-002.usm.bytes"
+    },
+    {
+      "index": 2,
+      "usmFileName": "light_sound-003.usm.bytes"
+    },
+    {
+      "index": 3,
+      "usmFileName": "light_sound-004.usm.bytes"
+    },
+    {
+      "index": 4,
+      "usmFileName": "light_sound-005.usm.bytes"
+    },
+    {
+      "index": 5,
+      "usmFileName": "light_sound-006.usm.bytes"
+    },
+    {
+      "index": 6,
+      "usmFileName": "light_sound-007.usm.bytes"
+    },
+    {
+      "index": 7,
+      "usmFileName": "light_sound-008.usm.bytes"
+    },
+    {
+      "index": 8,
+      "usmFileName": "light_sound-009.usm.bytes"
+    },
+    {
+      "index": 9,
+      "usmFileName": "light_sound-010.usm.bytes"
+    },
+    {
+      "index": 10,
+      "usmFileName": "light_sound-011.usm.bytes"
+    },
+    {
+      "index": 11,
+      "usmFileName": "light_sound-012.usm.bytes"
+    },
+    {
+      "index": 12,
+      "usmFileName": "light_sound-013.usm.bytes"
+    },
+    {
+      "index": 13,
+      "usmFileName": "light_sound-014.usm.bytes"
+    },
+    {
+      "index": 14,
+      "usmFileName": "light_sound-015.usm.bytes"
+    },
+    {
+      "index": 15,
+      "usmFileName": "light_sound-016.usm.bytes"
+    },
+    {
+      "index": 16,
+      "usmFileName": "light_sound-017.usm.bytes"
+    },
+    {
+      "index": 17,
+      "usmFileName": "light_sound-018.usm.bytes"
+    },
+    {
+      "index": 18,
+      "usmFileName": "light_sound-019.usm.bytes"
+    },
+    {
+      "index": 19,
+      "usmFileName": "light_sound-020.usm.bytes"
+    },
+    {
+      "index": 20,
+      "usmFileName": "light_sound-021.usm.bytes"
+    },
+    {
+      "index": 21,
+      "usmFileName": "light_sound-022.usm.bytes"
+    },
+    {
+      "index": 22,
+      "usmFileName": "light_sound-023.usm.bytes"
+    },
+    {
+      "index": 23,
+      "usmFileName": "light_sound-024.usm.bytes"
+    },
+    {
+      "index": 24,
+      "usmFileName": "light_sound-025.usm.bytes"
+    },
+    {
+      "index": 25,
+      "usmFileName": "light_sound-026.usm.bytes"
+    },
+    {
+      "index": 26,
+      "usmFileName": "light_sound-027.usm.bytes"
+    },
+    {
+      "index": 27,
+      "usmFileName": "light_sound-028.usm.bytes"
+    },
+    {
+      "index": 28,
+      "usmFileName": "light_sound-029.usm.bytes"
+    },
+    {
+      "index": 29,
+      "usmFileName": "light_sound-030.usm.bytes"
+    },
+    {
+      "index": 30,
+      "usmFileName": "light_sound-031.usm.bytes"
+    },
+    {
+      "index": 31,
+      "usmFileName": "light_sound-032.usm.bytes"
+    },
+    {
+      "index": 32,
+      "usmFileName": "light_sound-033.usm.bytes"
+    },
+    {
+      "index": 33,
+      "usmFileName": "light_sound-034.usm.bytes"
+    },
+    {
+      "index": 34,
+      "usmFileName": "light_sound-035.usm.bytes"
+    },
+    {
+      "index": 35,
+      "usmFileName": "light_sound-036.usm.bytes"
+    },
+    {
+      "index": 36,
+      "usmFileName": "light_sound-037.usm.bytes"
+    },
+    {
+      "index": 37,
+      "usmFileName": "light_sound-038.usm.bytes"
+    },
+    {
+      "index": 38,
+      "usmFileName": "light_sound-039.usm.bytes"
+    },
+    {
+      "index": 39,
+      "usmFileName": "light_sound-040.usm.bytes"
+    },
+    {
+      "index": 40,
+      "usmFileName": "light_sound-041.usm.bytes"
+    },
+    {
+      "index": 41,
+      "usmFileName": "light_sound-042.usm.bytes"
+    },
+    {
+      "index": 42,
+      "usmFileName": "light_sound-043.usm.bytes"
+    },
+    {
+      "index": 43,
+      "usmFileName": "light_sound-044.usm.bytes"
+    },
+    {
+      "index": 44,
+      "usmFileName": "light_sound-045.usm.bytes"
+    },
+    {
+      "index": 45,
+      "usmFileName": "light_sound-046.usm.bytes"
+    },
+    {
+      "index": 46,
+      "usmFileName": "light_sound-047.usm.bytes"
+    },
+    {
+      "index": 47,
+      "usmFileName": "light_sound-048.usm.bytes"
+    },
+    {
+      "index": 48,
+      "usmFileName": "light_sound-049.usm.bytes"
+    },
+    {
+      "index": 49,
+      "usmFileName": "light_sound-050.usm.bytes"
+    },
+    {
+      "index": 50,
+      "usmFileName": "light_sound-051.usm.bytes"
+    },
+    {
+      "index": 51,
+      "usmFileName": "light_sound-052.usm.bytes"
+    },
+    {
+      "index": 52,
+      "usmFileName": "light_sound-053.usm.bytes"
+    },
+    {
+      "index": 53,
+      "usmFileName": "light_sound-054.usm.bytes"
+    },
+    {
+      "index": 54,
+      "usmFileName": "light_sound-055.usm.bytes"
+    },
+    {
+      "index": 55,
+      "usmFileName": "light_sound-056.usm.bytes"
+    },
+    {
+      "index": 56,
+      "usmFileName": "light_sound-057.usm.bytes"
+    },
+    {
+      "index": 57,
+      "usmFileName": "light_sound-058.usm.bytes"
+    },
+    {
+      "index": 58,
+      "usmFileName": "light_sound-059.usm.bytes"
+    },
+    {
+      "index": 59,
+      "usmFileName": "light_sound-060.usm.bytes"
+    },
+    {
+      "index": 60,
+      "usmFileName": "light_sound-061.usm.bytes"
+    },
+    {
+      "index": 61,
+      "usmFileName": "light_sound-062.usm.bytes"
+    },
+    {
+      "index": 62,
+      "usmFileName": "light_sound-063.usm.bytes"
+    },
+    {
+      "index": 63,
+      "usmFileName": "light_sound-064.usm.bytes"
+    },
+    {
+      "index": 64,
+      "usmFileName": "light_sound-065.usm.bytes"
+    },
+    {
+      "index": 65,
+      "usmFileName": "light_sound-066.usm.bytes"
+    },
+    {
+      "index": 66,
+      "usmFileName": "light_sound-067.usm.bytes"
+    },
+    {
+      "index": 67,
+      "usmFileName": "light_sound-068.usm.bytes"
+    }
+  ]
+}

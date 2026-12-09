@@ -1,0 +1,67 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4439614360720044520
+  },
+  "m_Name": "MovieBundleBuildData",
+  "totalbyte": 26678656,
+  "movieBundleDatas": [
+    {
+      "index": 0,
+      "usmFileName": "01_leoneed_ed2-001.usm.bytes"
+    },
+    {
+      "index": 1,
+      "usmFileName": "01_leoneed_ed2-002.usm.bytes"
+    },
+    {
+      "index": 2,
+      "usmFileName": "01_leoneed_ed2-003.usm.bytes"
+    },
+    {
+      "index": 3,
+      "usmFileName": "01_leoneed_ed2-004.usm.bytes"
+    },
+    {
+      "index": 4,
+      "usmFileName": "01_leoneed_ed2-005.usm.bytes"
+    },
+    {
+      "index": 5,
+      "usmFileName": "01_leoneed_ed2-006.usm.bytes"
+    },
+    {
+      "index": 6,
+      "usmFileName": "01_leoneed_ed2-007.usm.bytes"
+    },
+    {
+      "index": 7,
+      "usmFileName": "01_leoneed_ed2-008.usm.bytes"
+    },
+    {
+      "index": 8,
+      "usmFileName": "01_leoneed_ed2-009.usm.bytes"
+    },
+    {
+      "index": 9,
+      "usmFileName": "01_leoneed_ed2-010.usm.bytes"
+    },
+    {
+      "index": 10,
+      "usmFileName": "01_leoneed_ed2-011.usm.bytes"
+    },
+    {
+      "index": 11,
+      "usmFileName": "01_leoneed_ed2-012.usm.bytes"
+    },
+    {
+      "index": 12,
+      "usmFileName": "01_leoneed_ed2-013.usm.bytes"
+    }
+  ]
+}

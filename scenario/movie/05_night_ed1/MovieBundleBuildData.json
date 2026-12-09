@@ -1,0 +1,55 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4439614360720044520
+  },
+  "m_Name": "MovieBundleBuildData",
+  "totalbyte": 20766048,
+  "movieBundleDatas": [
+    {
+      "index": 0,
+      "usmFileName": "05_night_ed1-001.usm.bytes"
+    },
+    {
+      "index": 1,
+      "usmFileName": "05_night_ed1-002.usm.bytes"
+    },
+    {
+      "index": 2,
+      "usmFileName": "05_night_ed1-003.usm.bytes"
+    },
+    {
+      "index": 3,
+      "usmFileName": "05_night_ed1-004.usm.bytes"
+    },
+    {
+      "index": 4,
+      "usmFileName": "05_night_ed1-005.usm.bytes"
+    },
+    {
+      "index": 5,
+      "usmFileName": "05_night_ed1-006.usm.bytes"
+    },
+    {
+      "index": 6,
+      "usmFileName": "05_night_ed1-007.usm.bytes"
+    },
+    {
+      "index": 7,
+      "usmFileName": "05_night_ed1-008.usm.bytes"
+    },
+    {
+      "index": 8,
+      "usmFileName": "05_night_ed1-009.usm.bytes"
+    },
+    {
+      "index": 9,
+      "usmFileName": "05_night_ed1-010.usm.bytes"
+    }
+  ]
+}
