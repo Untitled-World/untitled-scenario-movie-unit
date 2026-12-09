@@ -1,0 +1,83 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4439614360720044520
+  },
+  "m_Name": "MovieBundleBuildData",
+  "totalbyte": 35293056,
+  "movieBundleDatas": [
+    {
+      "index": 0,
+      "usmFileName": "street_ed1_logoanimation_se_fix_01-001.usm.bytes"
+    },
+    {
+      "index": 1,
+      "usmFileName": "street_ed1_logoanimation_se_fix_01-002.usm.bytes"
+    },
+    {
+      "index": 2,
+      "usmFileName": "street_ed1_logoanimation_se_fix_01-003.usm.bytes"
+    },
+    {
+      "index": 3,
+      "usmFileName": "street_ed1_logoanimation_se_fix_01-004.usm.bytes"
+    },
+    {
+      "index": 4,
+      "usmFileName": "street_ed1_logoanimation_se_fix_01-005.usm.bytes"
+    },
+    {
+      "index": 5,
+      "usmFileName": "street_ed1_logoanimation_se_fix_01-006.usm.bytes"
+    },
+    {
+      "index": 6,
+      "usmFileName": "street_ed1_logoanimation_se_fix_01-007.usm.bytes"
+    },
+    {
+      "index": 7,
+      "usmFileName": "street_ed1_logoanimation_se_fix_01-008.usm.bytes"
+    },
+    {
+      "index": 8,
+      "usmFileName": "street_ed1_logoanimation_se_fix_01-009.usm.bytes"
+    },
+    {
+      "index": 9,
+      "usmFileName": "street_ed1_logoanimation_se_fix_01-010.usm.bytes"
+    },
+    {
+      "index": 10,
+      "usmFileName": "street_ed1_logoanimation_se_fix_01-011.usm.bytes"
+    },
+    {
+      "index": 11,
+      "usmFileName": "street_ed1_logoanimation_se_fix_01-012.usm.bytes"
+    },
+    {
+      "index": 12,
+      "usmFileName": "street_ed1_logoanimation_se_fix_01-013.usm.bytes"
+    },
+    {
+      "index": 13,
+      "usmFileName": "street_ed1_logoanimation_se_fix_01-014.usm.bytes"
+    },
+    {
+      "index": 14,
+      "usmFileName": "street_ed1_logoanimation_se_fix_01-015.usm.bytes"
+    },
+    {
+      "index": 15,
+      "usmFileName": "street_ed1_logoanimation_se_fix_01-016.usm.bytes"
+    },
+    {
+      "index": 16,
+      "usmFileName": "street_ed1_logoanimation_se_fix_01-017.usm.bytes"
+    }
+  ]
+}
