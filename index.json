@@ -1,0 +1,529 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-scenario-movie-unit",
+  "kind": "scenario",
+  "assetVersion": "7.1.0.95",
+  "updatedAt": "2026-12-09T02:03:10.168077+00:00",
+  "bundleCount": 23,
+  "fileCount": 47,
+  "totalBytes": 273671526,
+  "files": [
+    {
+      "path": "scenario/movie/01_leoneed_ed1/MovieBundleBuildData.json",
+      "bundleName": "scenario/movie/01_leoneed_ed1",
+      "sha256": "2fae7ff3ffe52358d8af9f6a58144c0d5ef3e9778dbb235676e2d35855e5f9a0",
+      "size": 5950,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/01_leoneed_ed1/Leoneed_ed1_logoanimation_se_fix.mp4",
+      "bundleName": "scenario/movie/01_leoneed_ed1",
+      "sha256": "5547156c2b48b9a9cc0fdff5f2d3ebc2945656478852d8cabb8db69db9a62160",
+      "size": 8751596,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/01_leoneed_ed2/MovieBundleBuildData.json",
+      "bundleName": "scenario/movie/01_leoneed_ed2",
+      "sha256": "9ef5255de2d408249e3ec477ec33bdd94e7ade6292cfe75d46b80962398c75fb",
+      "size": 1330,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/01_leoneed_ed2/01_leoneed_ed2.mp4",
+      "bundleName": "scenario/movie/01_leoneed_ed2",
+      "sha256": "6bcaa346bd9782570edaa756860fe2a19dd8d2f859e61f944c29ce73bf75f25e",
+      "size": 20681648,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/02_idol_ed1/MovieBundleBuildData.json",
+      "bundleName": "scenario/movie/02_idol_ed1",
+      "sha256": "4c5e6435bc9fee6a18cafbebd870f2864564109324f2af08dd9f0d695ede5a39",
+      "size": 1018,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/02_idol_ed1/idol_ed1.mp4",
+      "bundleName": "scenario/movie/02_idol_ed1",
+      "sha256": "3d4107731261a32afe25e51f08bf4de5a3e2c76af6c95f26c3d1f5731457aced",
+      "size": 13406255,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/02_idol_ed2/MovieBundleBuildData.json",
+      "bundleName": "scenario/movie/02_idol_ed2",
+      "sha256": "ad618d265fc91d7da2605f7801e27967ade0187f04db950ae5f10044915da63d",
+      "size": 1291,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/02_idol_ed2/02_idol_ed2.mp4",
+      "bundleName": "scenario/movie/02_idol_ed2",
+      "sha256": "0cbed79f3c6af0ac17b8943805047333485cddcc429f1513ee0bf9d01e9fa004",
+      "size": 19725242,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/02_idol_ed3/MovieBundleBuildData.json",
+      "bundleName": "scenario/movie/02_idol_ed3",
+      "sha256": "202bccfe83014165530458189748b7430f28d663eefd0dd1028c373a76abe652",
+      "size": 1129,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/02_idol_ed3/02_idol_ed3.mp4",
+      "bundleName": "scenario/movie/02_idol_ed3",
+      "sha256": "910e1da80a6bda2d3567e57f37134e063b1f862ecb5a58176368bc7bb9cb4994",
+      "size": 13502705,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/03_street_ed1/MovieBundleBuildData.json",
+      "bundleName": "scenario/movie/03_street_ed1",
+      "sha256": "9315da68ea861427807d7df82a6ce9386fc6599ffaa1b3b62272e0c592c46627",
+      "size": 2006,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/03_street_ed1/street_ed1_logoanimation_se_fix_01.mp4",
+      "bundleName": "scenario/movie/03_street_ed1",
+      "sha256": "92861ebd2ded9886594387405542c6512b763939ecb2f287299c39b3ef66a526",
+      "size": 27955597,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/03_street_ed2/MovieBundleBuildData.json",
+      "bundleName": "scenario/movie/03_street_ed2",
+      "sha256": "1b9be69b244c8673da172fab0b4f3323d40a70b0afcbc1c3e4dca9796ff73a82",
+      "size": 904,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/03_street_ed2/03_street_ed2.mp4",
+      "bundleName": "scenario/movie/03_street_ed2",
+      "sha256": "c6d72c5fa593796805abfa8cf820f268d50f16418afe83fea7a17b3c8d6f0bcc",
+      "size": 9421603,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/03_street_ed3/MovieBundleBuildData.json",
+      "bundleName": "scenario/movie/03_street_ed3",
+      "sha256": "70774fa7ee1e76621c63f26239ef04fb3c9da012fe45ca3c89045bc9194b8448",
+      "size": 2728,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/03_street_ed3/03_street_ed3.mp4",
+      "bundleName": "scenario/movie/03_street_ed3",
+      "sha256": "3c26ab82ebef5d1b0fa0f90bed44ad849723c711f894393a842491c617b17b2b",
+      "size": 24000654,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/04_wonder_ed1/MovieBundleBuildData.json",
+      "bundleName": "scenario/movie/04_wonder_ed1",
+      "sha256": "60352652a69286d0c3f08b6fb4f4a16f77b47602eb8c4bdb4b3ebee4dba299a4",
+      "size": 11256,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/04_wonder_ed1/wonder_ed1_logoanimation_se_fix.mp4",
+      "bundleName": "scenario/movie/04_wonder_ed1",
+      "sha256": "9991c4f49c23b52666e3cffe75693da8b5d2698a6c8e44e5ffd77f81f9882b4b",
+      "size": 22033690,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/04_wonder_ed2/MovieBundleBuildData.json",
+      "bundleName": "scenario/movie/04_wonder_ed2",
+      "sha256": "40a84d20fae57cca97c57ab7939d74b182e40a57f46f3bdf6cc54eb0994d8201",
+      "size": 1649,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/04_wonder_ed2/04_wonder_ed2.mp4",
+      "bundleName": "scenario/movie/04_wonder_ed2",
+      "sha256": "2f436ed11a7a93e2e333e0d0bd08aac0be65817b00531708f74fbde4f40d7a99",
+      "size": 20351349,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/05_night_ed1/MovieBundleBuildData.json",
+      "bundleName": "scenario/movie/05_night_ed1",
+      "sha256": "cf2897b79528c791ffba6b151798c35ed91db084953c585e32c490eacb02489e",
+      "size": 1058,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/05_night_ed1/05_night_ed1.mp4",
+      "bundleName": "scenario/movie/05_night_ed1",
+      "sha256": "b59cc6ca9ab296f9e040b820d4cca3401985feaa92732ee751cebc84bf07e459",
+      "size": 12376088,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/05_night_ed2/MovieBundleBuildData.json",
+      "bundleName": "scenario/movie/05_night_ed2",
+      "sha256": "aa94883230f5d6ee34a1488f2fc2d20aaa3cb17e91fc4cab905c2bfab3808cbc",
+      "size": 734,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/05_night_ed2/05_night_ed2.mp4",
+      "bundleName": "scenario/movie/05_night_ed2",
+      "sha256": "14ec74d3b266431114da30cb861179521e1c3e23723f2203032fc5f88cf3f620",
+      "size": 7502400,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/05_night_ed3/MovieBundleBuildData.json",
+      "bundleName": "scenario/movie/05_night_ed3",
+      "sha256": "f983220ce4ec4118d5786bc4f01d6c99e4265b255615a17c447a34e3ef11bd3d",
+      "size": 815,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/05_night_ed3/05_night_ed3.mp4",
+      "bundleName": "scenario/movie/05_night_ed3",
+      "sha256": "3ea2e883a5d4c1565cca6b67d2717a3afcf6495e53af280045b86bff9ad0260c",
+      "size": 3222078,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/3rd_anv_movie/MovieBundleBuildData.json",
+      "bundleName": "scenario/movie/3rd_anv_movie",
+      "sha256": "76eb02a55c64b323d0da8871d4df0848eabe1f4980c723811f63c11204916369",
+      "size": 1151,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/3rd_anv_movie/3rd_anv_movie.mp4",
+      "bundleName": "scenario/movie/3rd_anv_movie",
+      "sha256": "dc1b882b0286469d5626910873490d52ca59193157b96159c60702261b5f23f1",
+      "size": 16210456,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/bg_link2_leoneed_ed5/MovieBundleBuildData.json",
+      "bundleName": "scenario/movie/bg_link2_leoneed_ed5",
+      "sha256": "3f5f2b98d58f9bdfe4632187d0f46e85c5e9933c95a97240d7fb9a90731d4c31",
+      "size": 591,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/bg_link2_leoneed_ed5/link2_leoneed_ed5.mp4",
+      "bundleName": "scenario/movie/bg_link2_leoneed_ed5",
+      "sha256": "3ab3dc025de77243c9310d3cd307f3f7c571937e306154087a8c449c3baa9151",
+      "size": 5539879,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/bg_mv_01band_20_ep7/MovieBundleBuildData.json",
+      "bundleName": "scenario/movie/bg_mv_01band_20_ep7",
+      "sha256": "58cdf0d3470d32ea40bd590ee8c5e672a850354a224674649af676db30fe33f6",
+      "size": 615,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/bg_mv_01band_20_ep7/bg_mv_01band_20_ep7_t03.mp4",
+      "bundleName": "scenario/movie/bg_mv_01band_20_ep7",
+      "sha256": "763430fe14c184f18ec1760274fff53e950ba14da1e1e40c92c48d7effeb4eb6",
+      "size": 5569667,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/bg_mv_01band_20_ep7/bg_mv_01band_20_ep7_t04.mp4",
+      "bundleName": "scenario/movie/bg_mv_01band_20_ep7",
+      "sha256": "88a9cbc33ed3a58bc63b15158a199890e854edf1544a20a1f6b1c7caab95073b",
+      "size": 5568313,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/bg_mv_04wonder_26_ep8/MovieBundleBuildData.json",
+      "bundleName": "scenario/movie/bg_mv_04wonder_26_ep8",
+      "sha256": "4bae13cc3c98eba149282f8ba5b45dd5bc6af7d7d0b5183d2d0eacb3fb715a66",
+      "size": 529,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/bg_mv_04wonder_26_ep8/bg_mv_04wonder_26_ep8_t04.mp4",
+      "bundleName": "scenario/movie/bg_mv_04wonder_26_ep8",
+      "sha256": "e1a1b4c7720740bfbcbceb70cd22eb35260a819dc6b5245653ad9513c8824fa3",
+      "size": 3629191,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/idol_opening/MovieBundleBuildData.json",
+      "bundleName": "scenario/movie/idol_opening",
+      "sha256": "728e6371e11ecab43ebe18752679e8d6d82907a275227b2ed6e88780fe29391e",
+      "size": 5344,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/idol_opening/idol.mp4",
+      "bundleName": "scenario/movie/idol_opening",
+      "sha256": "bd470fe950f774bec7970a9860de4bb10f9e3ccdea12aec20db29cf9d507ef52",
+      "size": 4320562,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/light_sound_opening/MovieBundleBuildData.json",
+      "bundleName": "scenario/movie/light_sound_opening",
+      "sha256": "68e6d06edef86ab86a8a3ff84a9c4a7d25699835a0e1486e2407102a7bfeb47f",
+      "size": 5746,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/light_sound_opening/light_sound.mp4",
+      "bundleName": "scenario/movie/light_sound_opening",
+      "sha256": "2778ac476e189c6eadd595ecd9686e192197814ba3c7c54f833e8da22fdb730e",
+      "size": 3024423,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/opening1/MovieBundleBuildData.json",
+      "bundleName": "scenario/movie/opening1",
+      "sha256": "0e0c5998063dd42e1b84e723a19af743c39744c180afa19ca45e25e44ce66660",
+      "size": 14121,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/opening1/opening1.mp4",
+      "bundleName": "scenario/movie/opening1",
+      "sha256": "d181ab7663a33d013e46a84b75ebd62bbf2f065afd67e5627e763704dadd7a2c",
+      "size": 12538984,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/school_refusal_opening/MovieBundleBuildData.json",
+      "bundleName": "scenario/movie/school_refusal_opening",
+      "sha256": "f468e9fb6b94e68677a793d921b9ef1e58c7a895846dd9b0330b5ed45a8437a1",
+      "size": 5950,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/school_refusal_opening/school_refusal.mp4",
+      "bundleName": "scenario/movie/school_refusal_opening",
+      "sha256": "7cb0a4929eef25c1f6b47233c3f6e2aff0b57f4de6246a8952c363ea2942f7b9",
+      "size": 4015688,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/street_opening/MovieBundleBuildData.json",
+      "bundleName": "scenario/movie/street_opening",
+      "sha256": "9969d0f160785b811b05778233e253bd71527cc1c1ad3c6ce4e7a90e897766ef",
+      "size": 5482,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/street_opening/street.mp4",
+      "bundleName": "scenario/movie/street_opening",
+      "sha256": "b58b80db0804d3b012c92cfe21d81ffea3d3d24edf2fdb880c8103479f610c66",
+      "size": 3520371,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/theme_park_opening/MovieBundleBuildData.json",
+      "bundleName": "scenario/movie/theme_park_opening",
+      "sha256": "0d69e734801d275ef75d3d5101cbaf206703075b11ca951780e70bd4ae2568e0",
+      "size": 6238,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "scenario/movie/theme_park_opening/theme_park.mp4",
+      "bundleName": "scenario/movie/theme_park_opening",
+      "sha256": "39c26720aad2f730459db52b6129e345e3dd1654dd57c2e31cf95436a4db6d9d",
+      "size": 6725452,
+      "width": null,
+      "height": null
+    }
+  ],
+  "bundles": [
+    {
+      "path": "bundles/scenario/movie/01_leoneed_ed1",
+      "bundleName": "scenario/movie/01_leoneed_ed1",
+      "sha256": "3cd7f2057d9c3b5ab2a4219a8378c35dde98be41208b4cba7e480a25f7d6c046",
+      "size": 13977998
+    },
+    {
+      "path": "bundles/scenario/movie/01_leoneed_ed2",
+      "bundleName": "scenario/movie/01_leoneed_ed2",
+      "sha256": "341e6822e2fa2ce11a47d20e56ce6e9cefe3a15f07a15baa518e3436670d08b9",
+      "size": 24988883
+    },
+    {
+      "path": "bundles/scenario/movie/02_idol_ed1",
+      "bundleName": "scenario/movie/02_idol_ed1",
+      "sha256": "578295f61b194f3f685cbc2fef75495cea229e92e05badb2147e44a4d01dfd36",
+      "size": 18511439
+    },
+    {
+      "path": "bundles/scenario/movie/02_idol_ed2",
+      "bundleName": "scenario/movie/02_idol_ed2",
+      "sha256": "5be4c22b2f10395603cd65ab2302206bf51f8d96778cc9a5291328d50371c189",
+      "size": 24975945
+    },
+    {
+      "path": "bundles/scenario/movie/02_idol_ed3",
+      "bundleName": "scenario/movie/02_idol_ed3",
+      "sha256": "149e4d1ed80528ae61030cbeeb10b5b97fdc73d890fc24fa77c46a5f6ef09ad4",
+      "size": 19915789
+    },
+    {
+      "path": "bundles/scenario/movie/03_street_ed1",
+      "bundleName": "scenario/movie/03_street_ed1",
+      "sha256": "6ca022340eac2640f411a928d41ab0d176b3dc9c1470d77a5d64bd12f2edf4bf",
+      "size": 33878201
+    },
+    {
+      "path": "bundles/scenario/movie/03_street_ed2",
+      "bundleName": "scenario/movie/03_street_ed2",
+      "sha256": "3a7a88f3dca45fb4b368e3aea3b44a0860b864925bec6c732ce5316070ffc5ff",
+      "size": 14726743
+    },
+    {
+      "path": "bundles/scenario/movie/03_street_ed3",
+      "bundleName": "scenario/movie/03_street_ed3",
+      "sha256": "ba8efe05b487c1d00c0ef150972e96e90c22164c3cd7e599626ef28996fac161",
+      "size": 58530409
+    },
+    {
+      "path": "bundles/scenario/movie/04_wonder_ed1",
+      "bundleName": "scenario/movie/04_wonder_ed1",
+      "sha256": "982b043ab1f46759d9f17a5245acc5cc813e3e9a9069c2329fd7220625dbe7fc",
+      "size": 28135181
+    },
+    {
+      "path": "bundles/scenario/movie/04_wonder_ed2",
+      "bundleName": "scenario/movie/04_wonder_ed2",
+      "sha256": "77ceb2127896c7e8b68c1f30c9f41b195b417290d0ce5ba8136f08cb31b4fb47",
+      "size": 34063493
+    },
+    {
+      "path": "bundles/scenario/movie/05_night_ed1",
+      "bundleName": "scenario/movie/05_night_ed1",
+      "sha256": "df9eb6fa4eb308f18f0e4c9043e8adf4d156151b316ee7a764896dd645eba880",
+      "size": 19112667
+    },
+    {
+      "path": "bundles/scenario/movie/05_night_ed2",
+      "bundleName": "scenario/movie/05_night_ed2",
+      "sha256": "aacd18e2bffbfe19691626077ba7835a6eff41630208bdc6435a8b9b248b40bd",
+      "size": 11363278
+    },
+    {
+      "path": "bundles/scenario/movie/05_night_ed3",
+      "bundleName": "scenario/movie/05_night_ed3",
+      "sha256": "10dbf76bf8c6b5531f2af51f913492dfd9c0a95f2d426c719526c83a6ee93a62",
+      "size": 8370538
+    },
+    {
+      "path": "bundles/scenario/movie/3rd_anv_movie",
+      "bundleName": "scenario/movie/3rd_anv_movie",
+      "sha256": "15f057559f5488a5797c89331aaf3d8662c87e8a341d624b68b284eb8c6685c7",
+      "size": 19925471
+    },
+    {
+      "path": "bundles/scenario/movie/bg_link2_leoneed_ed5",
+      "bundleName": "scenario/movie/bg_link2_leoneed_ed5",
+      "sha256": "67f951dbba34f534262373a562b0a742fc0ef7a8256493e859677da7396555ee",
+      "size": 6786524
+    },
+    {
+      "path": "bundles/scenario/movie/bg_mv_01band_20_ep7",
+      "bundleName": "scenario/movie/bg_mv_01band_20_ep7",
+      "sha256": "f7a2b2e363497a5faf3850469d2de774fa9f0e8bb3eaf575089239bf8374c8ae",
+      "size": 13603547
+    },
+    {
+      "path": "bundles/scenario/movie/bg_mv_04wonder_26_ep8",
+      "bundleName": "scenario/movie/bg_mv_04wonder_26_ep8",
+      "sha256": "143e9fa49a7b5f700f9477ecdf2da5aa0cd0a3e44cb54a27e773fc2458cd530b",
+      "size": 5541861
+    },
+    {
+      "path": "bundles/scenario/movie/idol_opening",
+      "bundleName": "scenario/movie/idol_opening",
+      "sha256": "14c84d6c7dae573c9eae9a12e507bd658c40b61c6544b3e80d285600331ca55c",
+      "size": 17346309
+    },
+    {
+      "path": "bundles/scenario/movie/light_sound_opening",
+      "bundleName": "scenario/movie/light_sound_opening",
+      "sha256": "8894308e6ca814dfc1906f63f7f509884147070811b54e686a82cd3ecc78d110",
+      "size": 17041973
+    },
+    {
+      "path": "bundles/scenario/movie/opening1",
+      "bundleName": "scenario/movie/opening1",
+      "sha256": "900117c648f72a09cd6a288e35ffdf3693c973f8194d28de14be9976103795ea",
+      "size": 45915613
+    },
+    {
+      "path": "bundles/scenario/movie/school_refusal_opening",
+      "bundleName": "scenario/movie/school_refusal_opening",
+      "sha256": "c652842cb4704bf485f0345be1d97fac9d3b9517062745885b937aaea413e4b3",
+      "size": 17430212
+    },
+    {
+      "path": "bundles/scenario/movie/street_opening",
+      "bundleName": "scenario/movie/street_opening",
+      "sha256": "ea067215035591da6f2c1df4dc538a6f7df8f9042fb81fdc742471d2fc403b07",
+      "size": 16937250
+    },
+    {
+      "path": "bundles/scenario/movie/theme_park_opening",
+      "bundleName": "scenario/movie/theme_park_opening",
+      "sha256": "35dceb0e71ce9ce8effb470eaf1eb95b712e283d8117878e73547862c17666d5",
+      "size": 19141876
+    }
+  ],
+  "bundleBytes": 490221200
+}
