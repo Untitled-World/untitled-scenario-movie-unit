@@ -1,0 +1,291 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4439614360720044520
+  },
+  "m_Name": "MovieBundleBuildData",
+  "totalbyte": 17875168,
+  "movieBundleDatas": [
+    {
+      "index": 0,
+      "usmFileName": "street-001.usm.bytes"
+    },
+    {
+      "index": 1,
+      "usmFileName": "street-002.usm.bytes"
+    },
+    {
+      "index": 2,
+      "usmFileName": "street-003.usm.bytes"
+    },
+    {
+      "index": 3,
+      "usmFileName": "street-004.usm.bytes"
+    },
+    {
+      "index": 4,
+      "usmFileName": "street-005.usm.bytes"
+    },
+    {
+      "index": 5,
+      "usmFileName": "street-006.usm.bytes"
+    },
+    {
+      "index": 6,
+      "usmFileName": "street-007.usm.bytes"
+    },
+    {
+      "index": 7,
+      "usmFileName": "street-008.usm.bytes"
+    },
+    {
+      "index": 8,
+      "usmFileName": "street-009.usm.bytes"
+    },
+    {
+      "index": 9,
+      "usmFileName": "street-010.usm.bytes"
+    },
+    {
+      "index": 10,
+      "usmFileName": "street-011.usm.bytes"
+    },
+    {
+      "index": 11,
+      "usmFileName": "street-012.usm.bytes"
+    },
+    {
+      "index": 12,
+      "usmFileName": "street-013.usm.bytes"
+    },
+    {
+      "index": 13,
+      "usmFileName": "street-014.usm.bytes"
+    },
+    {
+      "index": 14,
+      "usmFileName": "street-015.usm.bytes"
+    },
+    {
+      "index": 15,
+      "usmFileName": "street-016.usm.bytes"
+    },
+    {
+      "index": 16,
+      "usmFileName": "street-017.usm.bytes"
+    },
+    {
+      "index": 17,
+      "usmFileName": "street-018.usm.bytes"
+    },
+    {
+      "index": 18,
+      "usmFileName": "street-019.usm.bytes"
+    },
+    {
+      "index": 19,
+      "usmFileName": "street-020.usm.bytes"
+    },
+    {
+      "index": 20,
+      "usmFileName": "street-021.usm.bytes"
+    },
+    {
+      "index": 21,
+      "usmFileName": "street-022.usm.bytes"
+    },
+    {
+      "index": 22,
+      "usmFileName": "street-023.usm.bytes"
+    },
+    {
+      "index": 23,
+      "usmFileName": "street-024.usm.bytes"
+    },
+    {
+      "index": 24,
+      "usmFileName": "street-025.usm.bytes"
+    },
+    {
+      "index": 25,
+      "usmFileName": "street-026.usm.bytes"
+    },
+    {
+      "index": 26,
+      "usmFileName": "street-027.usm.bytes"
+    },
+    {
+      "index": 27,
+      "usmFileName": "street-028.usm.bytes"
+    },
+    {
+      "index": 28,
+      "usmFileName": "street-029.usm.bytes"
+    },
+    {
+      "index": 29,
+      "usmFileName": "street-030.usm.bytes"
+    },
+    {
+      "index": 30,
+      "usmFileName": "street-031.usm.bytes"
+    },
+    {
+      "index": 31,
+      "usmFileName": "street-032.usm.bytes"
+    },
+    {
+      "index": 32,
+      "usmFileName": "street-033.usm.bytes"
+    },
+    {
+      "index": 33,
+      "usmFileName": "street-034.usm.bytes"
+    },
+    {
+      "index": 34,
+      "usmFileName": "street-035.usm.bytes"
+    },
+    {
+      "index": 35,
+      "usmFileName": "street-036.usm.bytes"
+    },
+    {
+      "index": 36,
+      "usmFileName": "street-037.usm.bytes"
+    },
+    {
+      "index": 37,
+      "usmFileName": "street-038.usm.bytes"
+    },
+    {
+      "index": 38,
+      "usmFileName": "street-039.usm.bytes"
+    },
+    {
+      "index": 39,
+      "usmFileName": "street-040.usm.bytes"
+    },
+    {
+      "index": 40,
+      "usmFileName": "street-041.usm.bytes"
+    },
+    {
+      "index": 41,
+      "usmFileName": "street-042.usm.bytes"
+    },
+    {
+      "index": 42,
+      "usmFileName": "street-043.usm.bytes"
+    },
+    {
+      "index": 43,
+      "usmFileName": "street-044.usm.bytes"
+    },
+    {
+      "index": 44,
+      "usmFileName": "street-045.usm.bytes"
+    },
+    {
+      "index": 45,
+      "usmFileName": "street-046.usm.bytes"
+    },
+    {
+      "index": 46,
+      "usmFileName": "street-047.usm.bytes"
+    },
+    {
+      "index": 47,
+      "usmFileName": "street-048.usm.bytes"
+    },
+    {
+      "index": 48,
+      "usmFileName": "street-049.usm.bytes"
+    },
+    {
+      "index": 49,
+      "usmFileName": "street-050.usm.bytes"
+    },
+    {
+      "index": 50,
+      "usmFileName": "street-051.usm.bytes"
+    },
+    {
+      "index": 51,
+      "usmFileName": "street-052.usm.bytes"
+    },
+    {
+      "index": 52,
+      "usmFileName": "street-053.usm.bytes"
+    },
+    {
+      "index": 53,
+      "usmFileName": "street-054.usm.bytes"
+    },
+    {
+      "index": 54,
+      "usmFileName": "street-055.usm.bytes"
+    },
+    {
+      "index": 55,
+      "usmFileName": "street-056.usm.bytes"
+    },
+    {
+      "index": 56,
+      "usmFileName": "street-057.usm.bytes"
+    },
+    {
+      "index": 57,
+      "usmFileName": "street-058.usm.bytes"
+    },
+    {
+      "index": 58,
+      "usmFileName": "street-059.usm.bytes"
+    },
+    {
+      "index": 59,
+      "usmFileName": "street-060.usm.bytes"
+    },
+    {
+      "index": 60,
+      "usmFileName": "street-061.usm.bytes"
+    },
+    {
+      "index": 61,
+      "usmFileName": "street-062.usm.bytes"
+    },
+    {
+      "index": 62,
+      "usmFileName": "street-063.usm.bytes"
+    },
+    {
+      "index": 63,
+      "usmFileName": "street-064.usm.bytes"
+    },
+    {
+      "index": 64,
+      "usmFileName": "street-065.usm.bytes"
+    },
+    {
+      "index": 65,
+      "usmFileName": "street-066.usm.bytes"
+    },
+    {
+      "index": 66,
+      "usmFileName": "street-067.usm.bytes"
+    },
+    {
+      "index": 67,
+      "usmFileName": "street-068.usm.bytes"
+    },
+    {
+      "index": 68,
+      "usmFileName": "street-069.usm.bytes"
+    }
+  ]
+}

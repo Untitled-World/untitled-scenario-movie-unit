@@ -1,0 +1,287 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4439614360720044520
+  },
+  "m_Name": "MovieBundleBuildData",
+  "totalbyte": 17644192,
+  "movieBundleDatas": [
+    {
+      "index": 0,
+      "usmFileName": "school_refusal-001.usm.bytes"
+    },
+    {
+      "index": 1,
+      "usmFileName": "school_refusal-002.usm.bytes"
+    },
+    {
+      "index": 2,
+      "usmFileName": "school_refusal-003.usm.bytes"
+    },
+    {
+      "index": 3,
+      "usmFileName": "school_refusal-004.usm.bytes"
+    },
+    {
+      "index": 4,
+      "usmFileName": "school_refusal-005.usm.bytes"
+    },
+    {
+      "index": 5,
+      "usmFileName": "school_refusal-006.usm.bytes"
+    },
+    {
+      "index": 6,
+      "usmFileName": "school_refusal-007.usm.bytes"
+    },
+    {
+      "index": 7,
+      "usmFileName": "school_refusal-008.usm.bytes"
+    },
+    {
+      "index": 8,
+      "usmFileName": "school_refusal-009.usm.bytes"
+    },
+    {
+      "index": 9,
+      "usmFileName": "school_refusal-010.usm.bytes"
+    },
+    {
+      "index": 10,
+      "usmFileName": "school_refusal-011.usm.bytes"
+    },
+    {
+      "index": 11,
+      "usmFileName": "school_refusal-012.usm.bytes"
+    },
+    {
+      "index": 12,
+      "usmFileName": "school_refusal-013.usm.bytes"
+    },
+    {
+      "index": 13,
+      "usmFileName": "school_refusal-014.usm.bytes"
+    },
+    {
+      "index": 14,
+      "usmFileName": "school_refusal-015.usm.bytes"
+    },
+    {
+      "index": 15,
+      "usmFileName": "school_refusal-016.usm.bytes"
+    },
+    {
+      "index": 16,
+      "usmFileName": "school_refusal-017.usm.bytes"
+    },
+    {
+      "index": 17,
+      "usmFileName": "school_refusal-018.usm.bytes"
+    },
+    {
+      "index": 18,
+      "usmFileName": "school_refusal-019.usm.bytes"
+    },
+    {
+      "index": 19,
+      "usmFileName": "school_refusal-020.usm.bytes"
+    },
+    {
+      "index": 20,
+      "usmFileName": "school_refusal-021.usm.bytes"
+    },
+    {
+      "index": 21,
+      "usmFileName": "school_refusal-022.usm.bytes"
+    },
+    {
+      "index": 22,
+      "usmFileName": "school_refusal-023.usm.bytes"
+    },
+    {
+      "index": 23,
+      "usmFileName": "school_refusal-024.usm.bytes"
+    },
+    {
+      "index": 24,
+      "usmFileName": "school_refusal-025.usm.bytes"
+    },
+    {
+      "index": 25,
+      "usmFileName": "school_refusal-026.usm.bytes"
+    },
+    {
+      "index": 26,
+      "usmFileName": "school_refusal-027.usm.bytes"
+    },
+    {
+      "index": 27,
+      "usmFileName": "school_refusal-028.usm.bytes"
+    },
+    {
+      "index": 28,
+      "usmFileName": "school_refusal-029.usm.bytes"
+    },
+    {
+      "index": 29,
+      "usmFileName": "school_refusal-030.usm.bytes"
+    },
+    {
+      "index": 30,
+      "usmFileName": "school_refusal-031.usm.bytes"
+    },
+    {
+      "index": 31,
+      "usmFileName": "school_refusal-032.usm.bytes"
+    },
+    {
+      "index": 32,
+      "usmFileName": "school_refusal-033.usm.bytes"
+    },
+    {
+      "index": 33,
+      "usmFileName": "school_refusal-034.usm.bytes"
+    },
+    {
+      "index": 34,
+      "usmFileName": "school_refusal-035.usm.bytes"
+    },
+    {
+      "index": 35,
+      "usmFileName": "school_refusal-036.usm.bytes"
+    },
+    {
+      "index": 36,
+      "usmFileName": "school_refusal-037.usm.bytes"
+    },
+    {
+      "index": 37,
+      "usmFileName": "school_refusal-038.usm.bytes"
+    },
+    {
+      "index": 38,
+      "usmFileName": "school_refusal-039.usm.bytes"
+    },
+    {
+      "index": 39,
+      "usmFileName": "school_refusal-040.usm.bytes"
+    },
+    {
+      "index": 40,
+      "usmFileName": "school_refusal-041.usm.bytes"
+    },
+    {
+      "index": 41,
+      "usmFileName": "school_refusal-042.usm.bytes"
+    },
+    {
+      "index": 42,
+      "usmFileName": "school_refusal-043.usm.bytes"
+    },
+    {
+      "index": 43,
+      "usmFileName": "school_refusal-044.usm.bytes"
+    },
+    {
+      "index": 44,
+      "usmFileName": "school_refusal-045.usm.bytes"
+    },
+    {
+      "index": 45,
+      "usmFileName": "school_refusal-046.usm.bytes"
+    },
+    {
+      "index": 46,
+      "usmFileName": "school_refusal-047.usm.bytes"
+    },
+    {
+      "index": 47,
+      "usmFileName": "school_refusal-048.usm.bytes"
+    },
+    {
+      "index": 48,
+      "usmFileName": "school_refusal-049.usm.bytes"
+    },
+    {
+      "index": 49,
+      "usmFileName": "school_refusal-050.usm.bytes"
+    },
+    {
+      "index": 50,
+      "usmFileName": "school_refusal-051.usm.bytes"
+    },
+    {
+      "index": 51,
+      "usmFileName": "school_refusal-052.usm.bytes"
+    },
+    {
+      "index": 52,
+      "usmFileName": "school_refusal-053.usm.bytes"
+    },
+    {
+      "index": 53,
+      "usmFileName": "school_refusal-054.usm.bytes"
+    },
+    {
+      "index": 54,
+      "usmFileName": "school_refusal-055.usm.bytes"
+    },
+    {
+      "index": 55,
+      "usmFileName": "school_refusal-056.usm.bytes"
+    },
+    {
+      "index": 56,
+      "usmFileName": "school_refusal-057.usm.bytes"
+    },
+    {
+      "index": 57,
+      "usmFileName": "school_refusal-058.usm.bytes"
+    },
+    {
+      "index": 58,
+      "usmFileName": "school_refusal-059.usm.bytes"
+    },
+    {
+      "index": 59,
+      "usmFileName": "school_refusal-060.usm.bytes"
+    },
+    {
+      "index": 60,
+      "usmFileName": "school_refusal-061.usm.bytes"
+    },
+    {
+      "index": 61,
+      "usmFileName": "school_refusal-062.usm.bytes"
+    },
+    {
+      "index": 62,
+      "usmFileName": "school_refusal-063.usm.bytes"
+    },
+    {
+      "index": 63,
+      "usmFileName": "school_refusal-064.usm.bytes"
+    },
+    {
+      "index": 64,
+      "usmFileName": "school_refusal-065.usm.bytes"
+    },
+    {
+      "index": 65,
+      "usmFileName": "school_refusal-066.usm.bytes"
+    },
+    {
+      "index": 66,
+      "usmFileName": "school_refusal-067.usm.bytes"
+    },
+    {
+      "index": 67,
+      "usmFileName": "school_refusal-068.usm.bytes"
+    }
+  ]
+}

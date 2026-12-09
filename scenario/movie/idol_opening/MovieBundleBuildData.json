@@ -1,0 +1,291 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4439614360720044520
+  },
+  "m_Name": "MovieBundleBuildData",
+  "totalbyte": 18069184,
+  "movieBundleDatas": [
+    {
+      "index": 0,
+      "usmFileName": "idol-001.usm.bytes"
+    },
+    {
+      "index": 1,
+      "usmFileName": "idol-002.usm.bytes"
+    },
+    {
+      "index": 2,
+      "usmFileName": "idol-003.usm.bytes"
+    },
+    {
+      "index": 3,
+      "usmFileName": "idol-004.usm.bytes"
+    },
+    {
+      "index": 4,
+      "usmFileName": "idol-005.usm.bytes"
+    },
+    {
+      "index": 5,
+      "usmFileName": "idol-006.usm.bytes"
+    },
+    {
+      "index": 6,
+      "usmFileName": "idol-007.usm.bytes"
+    },
+    {
+      "index": 7,
+      "usmFileName": "idol-008.usm.bytes"
+    },
+    {
+      "index": 8,
+      "usmFileName": "idol-009.usm.bytes"
+    },
+    {
+      "index": 9,
+      "usmFileName": "idol-010.usm.bytes"
+    },
+    {
+      "index": 10,
+      "usmFileName": "idol-011.usm.bytes"
+    },
+    {
+      "index": 11,
+      "usmFileName": "idol-012.usm.bytes"
+    },
+    {
+      "index": 12,
+      "usmFileName": "idol-013.usm.bytes"
+    },
+    {
+      "index": 13,
+      "usmFileName": "idol-014.usm.bytes"
+    },
+    {
+      "index": 14,
+      "usmFileName": "idol-015.usm.bytes"
+    },
+    {
+      "index": 15,
+      "usmFileName": "idol-016.usm.bytes"
+    },
+    {
+      "index": 16,
+      "usmFileName": "idol-017.usm.bytes"
+    },
+    {
+      "index": 17,
+      "usmFileName": "idol-018.usm.bytes"
+    },
+    {
+      "index": 18,
+      "usmFileName": "idol-019.usm.bytes"
+    },
+    {
+      "index": 19,
+      "usmFileName": "idol-020.usm.bytes"
+    },
+    {
+      "index": 20,
+      "usmFileName": "idol-021.usm.bytes"
+    },
+    {
+      "index": 21,
+      "usmFileName": "idol-022.usm.bytes"
+    },
+    {
+      "index": 22,
+      "usmFileName": "idol-023.usm.bytes"
+    },
+    {
+      "index": 23,
+      "usmFileName": "idol-024.usm.bytes"
+    },
+    {
+      "index": 24,
+      "usmFileName": "idol-025.usm.bytes"
+    },
+    {
+      "index": 25,
+      "usmFileName": "idol-026.usm.bytes"
+    },
+    {
+      "index": 26,
+      "usmFileName": "idol-027.usm.bytes"
+    },
+    {
+      "index": 27,
+      "usmFileName": "idol-028.usm.bytes"
+    },
+    {
+      "index": 28,
+      "usmFileName": "idol-029.usm.bytes"
+    },
+    {
+      "index": 29,
+      "usmFileName": "idol-030.usm.bytes"
+    },
+    {
+      "index": 30,
+      "usmFileName": "idol-031.usm.bytes"
+    },
+    {
+      "index": 31,
+      "usmFileName": "idol-032.usm.bytes"
+    },
+    {
+      "index": 32,
+      "usmFileName": "idol-033.usm.bytes"
+    },
+    {
+      "index": 33,
+      "usmFileName": "idol-034.usm.bytes"
+    },
+    {
+      "index": 34,
+      "usmFileName": "idol-035.usm.bytes"
+    },
+    {
+      "index": 35,
+      "usmFileName": "idol-036.usm.bytes"
+    },
+    {
+      "index": 36,
+      "usmFileName": "idol-037.usm.bytes"
+    },
+    {
+      "index": 37,
+      "usmFileName": "idol-038.usm.bytes"
+    },
+    {
+      "index": 38,
+      "usmFileName": "idol-039.usm.bytes"
+    },
+    {
+      "index": 39,
+      "usmFileName": "idol-040.usm.bytes"
+    },
+    {
+      "index": 40,
+      "usmFileName": "idol-041.usm.bytes"
+    },
+    {
+      "index": 41,
+      "usmFileName": "idol-042.usm.bytes"
+    },
+    {
+      "index": 42,
+      "usmFileName": "idol-043.usm.bytes"
+    },
+    {
+      "index": 43,
+      "usmFileName": "idol-044.usm.bytes"
+    },
+    {
+      "index": 44,
+      "usmFileName": "idol-045.usm.bytes"
+    },
+    {
+      "index": 45,
+      "usmFileName": "idol-046.usm.bytes"
+    },
+    {
+      "index": 46,
+      "usmFileName": "idol-047.usm.bytes"
+    },
+    {
+      "index": 47,
+      "usmFileName": "idol-048.usm.bytes"
+    },
+    {
+      "index": 48,
+      "usmFileName": "idol-049.usm.bytes"
+    },
+    {
+      "index": 49,
+      "usmFileName": "idol-050.usm.bytes"
+    },
+    {
+      "index": 50,
+      "usmFileName": "idol-051.usm.bytes"
+    },
+    {
+      "index": 51,
+      "usmFileName": "idol-052.usm.bytes"
+    },
+    {
+      "index": 52,
+      "usmFileName": "idol-053.usm.bytes"
+    },
+    {
+      "index": 53,
+      "usmFileName": "idol-054.usm.bytes"
+    },
+    {
+      "index": 54,
+      "usmFileName": "idol-055.usm.bytes"
+    },
+    {
+      "index": 55,
+      "usmFileName": "idol-056.usm.bytes"
+    },
+    {
+      "index": 56,
+      "usmFileName": "idol-057.usm.bytes"
+    },
+    {
+      "index": 57,
+      "usmFileName": "idol-058.usm.bytes"
+    },
+    {
+      "index": 58,
+      "usmFileName": "idol-059.usm.bytes"
+    },
+    {
+      "index": 59,
+      "usmFileName": "idol-060.usm.bytes"
+    },
+    {
+      "index": 60,
+      "usmFileName": "idol-061.usm.bytes"
+    },
+    {
+      "index": 61,
+      "usmFileName": "idol-062.usm.bytes"
+    },
+    {
+      "index": 62,
+      "usmFileName": "idol-063.usm.bytes"
+    },
+    {
+      "index": 63,
+      "usmFileName": "idol-064.usm.bytes"
+    },
+    {
+      "index": 64,
+      "usmFileName": "idol-065.usm.bytes"
+    },
+    {
+      "index": 65,
+      "usmFileName": "idol-066.usm.bytes"
+    },
+    {
+      "index": 66,
+      "usmFileName": "idol-067.usm.bytes"
+    },
+    {
+      "index": 67,
+      "usmFileName": "idol-068.usm.bytes"
+    },
+    {
+      "index": 68,
+      "usmFileName": "idol-069.usm.bytes"
+    }
+  ]
+}
